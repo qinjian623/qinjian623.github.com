@@ -2,7 +2,7 @@
 layout: post
 title: BEVLaneDet 的非官方实现
 ---
-[知乎原文](https://zhuanlan.zhihu.com/p/2118295568644568287)
+[*Link:*](https://zhuanlan.zhihu.com/p/2118295568644568287)
 
 由于论文发布后的种种原因，我们的代码在短暂公开后即关闭。GitHub Issue 下也一直有复现相关的讨论，大部分都有一个点左右的差异。
 

@@ -3,8 +3,14 @@
     "name": "自动驾驶 / BEV",
     "slug": "ad-bev",
     "description": "自动驾驶感知、BEV、车道线、传感器、规划和数据闭环。",
-    "count": 30,
+    "count": 31,
     "articles": [
+      {
+        "date": "2026-12-26",
+        "title": "BEVLaneDet 的非官方实现",
+        "url": "/2026/12/26/bevlanedet-unofficial.html",
+        "excerpt": "由于论文发布后的种种原因，我们的代码在短暂公开后即关闭。GitHub Issue 下也一直有复现相关的讨论，大部分都有一个点左右的差异。 本来已经是几年前的工作，我自己都已经不怎么关注。但是 GitHub 上的 SunlifeV（github.com/SunlifeV）最近完成了独立复现，并且提供了代码和权重： github.com/SunlifeV/..."
+      },
       {
         "date": "2026-05-05",
         "title": "流水账【23-26】- 01 - 杂项",
