@@ -1,13 +1,14 @@
 [
   {
     "date": "2026-12-26",
-    "title": "折腾了一下红警 2",
+    "title": "移植红警 2 到 macOS 和 Linux 平台",
     "url": "/2026/12/26/ra2.html",
     "source": "post_md",
     "source_path": "_posts/2026-12-26-ra2.md",
     "topic": "向量搜索 / GPU / 系统",
     "topic_slug": "vector-gpu-systems",
-    "excerpt": "最近发现居然有人把《红色警戒 2：尤里的复仇》反编译了。gibbo101/ra2-decomp，有兴趣的可以去看一下。 既然都有代码了，顺手移植个 Linux 版本吧。弄完了 Linux，又顺便弄了个 macOS arm64 的版本，连 GPU 绘制也一起做了。 当然，我说的“顺手”、“顺便”，指的是 AI。两个版本的移植和 GPU 绘制都是 vibe..."
+    "excerpt": "最近发现居然有人把《红色警戒 2：尤里的复仇》反编译了。gibbo101/ra2-decomp，有兴趣的可以去看一下。 既然都有代码了，顺手移植个 Linux 版本吧。弄完了 Linux，又顺便弄了个 macOS arm64 的版本，连 GPU 绘制也一起做了。 当然，我说的“顺手”、“顺便”，指的是 AI。两个版本的移植和 GPU 绘制都是 vibe...",
+    "original_url": "https://zhuanlan.zhihu.com/p/2120271949381244754"
   },
   {
     "date": "2026-12-26",
